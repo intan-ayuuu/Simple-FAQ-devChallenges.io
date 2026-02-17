@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Cheat Sheet</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+  }
+
+  /* Container px fixed */
+  .container-px {
+    width: 600px;           /* fix width */
+    margin: 20px auto;      /* top/bottom 20px, horizontal center */
+    padding: 20px;          /* isi dari border */
+    background: #ffcccb;
+  }
+
+  /* Container % flexible */
+  .container-percent {
+    width: 80%;             /* fleksibel */
+    max-width: 800px;       /* jangan kebesaran */
+    margin: 0 auto;         /* horizontal center */
+    padding: 20px;
+    background: #90ee90;
+  }
+
+  /* Container dengan vh/vw */
+  .container-vh {
+    width: 50vw;            /* setengah layar lebar */
+    height: 50vh;           /* setengah layar tinggi */
+    margin: 10px auto;
+    padding: 10px;
+    background: #add8e6;
+    text-align: center;
+  }
+
+  /* Margin / padding shorthand example */
+  .box {
+    width: 100px;
+    height: 100px;
+    background: #ffa500;
+    margin: 10px 20px 30px 40px;  /* top right bottom left */
+    padding: 5px 10px;            /* vertical horizontal */
+  }
+
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;">CSS Cheat Sheet Example</h2>
+
+<div class="container-px">
+  Container fixed 600px (px)  
+</div>
+
+<div class="container-percent">
+  Container flexible 80% (max-width 800px)
+</div>
+
+<div class="container-vh">
+  Container responsive vw/vh  
+</div>
+
+<div class="box">
+  Box dengan margin & padding shorthand
+</div>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+:root {
+  --primary-color: #111827;
+  --secondary-color: #4b5563;
+  --bg-white: #ffffff;
+  --bg-subtle: #f9fafb; 
+  --link-blue: #3b82f6;
+  --border-color: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: var(--secondary-color);
+  line-height: 1.6;
+  background-color: var(--bg-subtle);
+}
+
+.container, .container-small {
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header-section {
+  background-color: var(--bg-white);
+  padding: 80px 0 70px 0;
+  text-align: center;
+}
+
+.header-section h1 {
+  color: var(--primary-color);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.faq-section {
+  background-color: var(--bg-subtle);
+  padding: 60px 0;
+}
+
+.question-box h3 {
+  color: var(--primary-color);
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.question-box p {
+    margin-bottom: 16px;
+}
+
+ol, ul {
+    margin-bottom: 16px;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+span {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+li a {
+  color: var(--link-blue);
+}
+li a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.color, p span {
+  color: var(--link-blue);
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.color,p span:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  margin: 40px 0;
+}
+
+.author-info {
+    padding: 20px;
+    font-size: 14px;
+    text-align: center;
+    background-color: var(--bg-subtle);
+    color: var(--secondary-color);
+}
+
+.author-info a {
+    color: var(--link-blue);
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .header-section {
+    padding: 60px 20px 40px 20px; 
+  }
+
+  .header-section h1 {
+    font-size: 26px; 
+  }
+
+  .faq-section {
+    padding: 40px 20px; 
+  }
+
+  .question-box h3 {
+    font-size: 20px;
+  }
+  
+  ol, ul {
+    padding-left: 15px; 
+  }
+}
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .container, .container-small {
+    max-width: 80%; 
+}
+}
